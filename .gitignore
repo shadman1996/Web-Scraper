@@ -1,0 +1,18 @@
+# Playwright session caches
+browser_session/
+
+# Output folder containing generated Word documents
+scraped_articles/
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Temporary images created during base64 decoding
+_temp_*
+
+# IDEs
+.vscode/
+.idea/
